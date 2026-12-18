@@ -1,0 +1,41 @@
+body {
+    background-color: #9c9797;
+    font-family: sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.app {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+}
+
+.progress {
+    height: 20px;
+    width: 500px;
+    background-color: #e9ecef;
+    border: 1px solid #000;
+    border-radius: 15px;
+    position: relative;
+    overflow: hidden;
+}
+
+.progress span {
+    position: absolute;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+}
+
+.progress div {
+    height: 100%;
+    background-color: #00c251;
+    color: #fff;
+    font-weight: bold;
+}
