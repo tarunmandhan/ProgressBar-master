@@ -16,7 +16,7 @@ const App = () => {
 
   return (
     <>
-      <div className="app">
+     <div className="app">
         <span>progress Bar</span>
         <ProgressBar value={value} onComplete={() => setSuccess(true)} />
         <span>{success ? "Completed!" : "Loading..."}</span>
