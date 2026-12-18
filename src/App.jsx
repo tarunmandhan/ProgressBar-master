@@ -8,7 +8,7 @@ const App = () => {
   useEffect(() => {
     const timer = setInterval(() => {
       setValue((prev) => prev + 1);
-      console.log(value);
+      // console.log(value);
     }, 200);
 
     return () => clearInterval(timer);
